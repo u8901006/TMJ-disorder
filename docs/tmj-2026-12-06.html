@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>TMJ Disorder Daily &middot; 顳顎關節障礙文獻日報 &middot; 2026年12月6日</title>
+<meta name="description" content="2026年12月6日 顳顎關節障礙文獻日報，由 AI 自動彙整 PubMed 最新論文"/>
+<style>
+  :root { --bg: #f6f1e8; --surface: #fffaf2; --line: #d8c5ab; --text: #2b2118; --muted: #766453; --accent: #8c4f2b; --accent-soft: #ead2bf; --card-bg: color-mix(in srgb, var(--surface) 92%, white); }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: radial-gradient(circle at top, #fff6ea 0, var(--bg) 55%, #ead8c6 100%); color: var(--text); font-family: "Noto Sans TC", "PingFang TC", "Helvetica Neue", Arial, sans-serif; min-height: 100vh; overflow-x: hidden; }
+  .container { position: relative; z-index: 1; max-width: 880px; margin: 0 auto; padding: 60px 32px 80px; }
+  header { display: flex; align-items: center; gap: 16px; margin-bottom: 52px; animation: fadeDown 0.6s ease both; }
+  .logo { width: 48px; height: 48px; border-radius: 14px; background: var(--accent); display: flex; align-items: center; justify-content: center; font-size: 22px; flex-shrink: 0; box-shadow: 0 4px 20px rgba(140,79,43,0.25); }
+  .header-text h1 { font-size: 22px; font-weight: 700; color: var(--text); letter-spacing: -0.3px; }
+  .header-meta { display: flex; gap: 8px; margin-top: 6px; flex-wrap: wrap; align-items: center; }
+  .badge { display: inline-block; padding: 3px 10px; border-radius: 20px; font-size: 11px; letter-spacing: 0.3px; }
+  .badge-date { background: var(--accent-soft); border: 1px solid var(--line); color: var(--accent); }
+  .badge-count { background: rgba(140,79,43,0.06); border: 1px solid var(--line); color: var(--muted); }
+  .badge-source { background: transparent; color: var(--muted); font-size: 11px; padding: 0 4px; }
+  .summary-card { background: var(--card-bg); border: 1px solid var(--line); border-radius: 24px; padding: 28px 32px; margin-bottom: 32px; box-shadow: 0 20px 60px rgba(61,36,15,0.06); animation: fadeUp 0.5s ease 0.1s both; }
+  .summary-card h2 { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.6px; color: var(--accent); margin-bottom: 16px; }
+  .summary-text { font-size: 15px; line-height: 1.8; color: var(--text); }
+  .section { margin-bottom: 36px; animation: fadeUp 0.5s ease both; }
+  .section-title { display: flex; align-items: center; gap: 10px; font-size: 17px; font-weight: 700; color: var(--text); margin-bottom: 16px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+  .section-icon { width: 28px; height: 28px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 14px; flex-shrink: 0; background: var(--accent-soft); }
+  .news-card { background: var(--card-bg); border: 1px solid var(--line); border-radius: 24px; padding: 22px 26px; margin-bottom: 12px; box-shadow: 0 8px 30px rgba(61,36,15,0.04); transition: background 0.2s, border-color 0.2s, transform 0.2s; }
+  .news-card:hover { transform: translateY(-2px); box-shadow: 0 12px 40px rgba(61,36,15,0.08); }
+  .news-card.featured { border-left: 3px solid var(--accent); }
+  .news-card.featured:hover { border-color: var(--accent); }
+  .card-header { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; }
+  .rank-badge { background: var(--accent); color: #fff7f0; font-weight: 700; font-size: 12px; padding: 2px 8px; border-radius: 6px; }
+  .emoji-icon { font-size: 18px; }
+  .card-header-row { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .emoji-sm { font-size: 14px; }
+  .news-card h3 { font-size: 15px; font-weight: 600; color: var(--text); margin-bottom: 8px; line-height: 1.5; }
+  .journal-source { font-size: 12px; color: var(--accent); margin-bottom: 8px; opacity: 0.8; }
+  .news-card p { font-size: 13.5px; line-height: 1.75; color: var(--muted); }
+  .card-footer { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  .tag { padding: 2px 9px; background: var(--accent-soft); border-radius: 999px; font-size: 11px; color: var(--accent); }
+  .news-card a { font-size: 12px; color: var(--accent); text-decoration: none; opacity: 0.7; margin-left: auto; }
+  .news-card a:hover { opacity: 1; }
+  .utility-high { color: #5a7a3a; font-size: 11px; font-weight: 600; padding: 2px 8px; background: rgba(90,122,58,0.1); border-radius: 4px; }
+  .utility-mid { color: #9f7a2e; font-size: 11px; font-weight: 600; padding: 2px 8px; background: rgba(159,122,46,0.1); border-radius: 4px; }
+  .utility-low { color: var(--muted); font-size: 11px; font-weight: 600; padding: 2px 8px; background: rgba(118,100,83,0.08); border-radius: 4px; }
+  .utility-sm { font-size: 10px; }
+  .pico-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 12px; padding: 12px; background: rgba(255,253,249,0.8); border-radius: 14px; border: 1px solid var(--line); }
+  .pico-item { display: flex; gap: 8px; align-items: baseline; }
+  .pico-label { font-size: 10px; font-weight: 700; color: #fff7f0; background: var(--accent); padding: 2px 6px; border-radius: 4px; flex-shrink: 0; }
+  .pico-text { font-size: 12px; color: var(--muted); line-height: 1.4; }
+  .keywords-section { margin-bottom: 36px; }
+  .keywords { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+  .keyword { padding: 5px 14px; background: var(--accent-soft); border: 1px solid var(--line); border-radius: 20px; font-size: 12px; color: var(--accent); cursor: default; transition: background 0.2s; }
+  .keyword:hover { background: rgba(140,79,43,0.18); }
+  .topic-section { margin-bottom: 36px; }
+  .topic-row { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+  .topic-name { font-size: 13px; color: var(--muted); width: 120px; flex-shrink: 0; text-align: right; }
+  .topic-bar-bg { flex: 1; height: 8px; background: var(--line); border-radius: 4px; overflow: hidden; }
+  .topic-bar { height: 100%; background: linear-gradient(90deg, var(--accent), #c47a4a); border-radius: 4px; transition: width 0.6s ease; }
+  .topic-count { font-size: 12px; color: var(--accent); width: 24px; }
+  .clinic-banner { margin-top: 48px; animation: fadeUp 0.5s ease 0.3s both; }
+  .clinic-links { display: flex; flex-direction: column; gap: 10px; }
+  .clinic-link { display: flex; align-items: center; gap: 14px; padding: 18px 24px; background: var(--card-bg); border: 1px solid var(--line); border-radius: 24px; text-decoration: none; color: var(--text); transition: all 0.2s; box-shadow: 0 8px 30px rgba(61,36,15,0.04); }
+  .clinic-link:hover { border-color: var(--accent); transform: translateY(-2px); box-shadow: 0 12px 40px rgba(61,36,15,0.08); }
+  .clinic-icon { font-size: 28px; flex-shrink: 0; }
+  .clinic-name { font-size: 15px; font-weight: 700; color: var(--text); flex: 1; }
+  .clinic-desc { font-size: 12px; color: var(--muted); font-weight: 400; }
+  .clinic-arrow { font-size: 18px; color: var(--accent); font-weight: 700; }
+  footer { margin-top: 32px; padding-top: 22px; border-top: 1px solid var(--line); font-size: 11.5px; color: var(--muted); display: flex; justify-content: space-between; animation: fadeUp 0.5s ease 0.5s both; }
+  footer a { color: var(--muted); text-decoration: none; }
+  footer a:hover { color: var(--accent); }
+  @keyframes fadeDown { from { opacity: 0; transform: translateY(-16px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+  @media (max-width: 600px) { .container { padding: 36px 18px 60px; } .summary-card, .news-card { padding: 20px 18px; } .pico-grid { grid-template-columns: 1fr; } footer { flex-direction: column; gap: 6px; text-align: center; } .topic-name { width: 80px; font-size: 11px; } }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <div class="logo">🦷</div>
+    <div class="header-text">
+      <h1>TMJ Disorder Daily &middot; 顳顎關節障礙文獻日報</h1>
+      <div class="header-meta">
+        <span class="badge badge-date">📅 2026年12月6日</span>
+        <span class="badge badge-count">📊 26 篇文獻</span>
+        <span class="badge badge-source">Powered by PubMed + NVIDIA AI</span>
+      </div>
+    </div>
+  </header>
+
+  <div class="summary-card">
+    <h2>📋 今日文獻趨勢</h2>
+    <p class="summary-text">今日TMJ研究聚焦於再生醫學（如PRF、骨髓来源物質）與經典介入（手術、類固醇）之效果比較、慢性疼痛中枢敏化之評估與治癗策略調適，以及AI輔助病患教育與影像診斷的進展。系統性審視與大樣本前瞻性研究仍為熱門方向。</p>
+  </div>
+
+  <div class="section"><div class="section-title"><span class="section-icon">⭐</span>今日精選 TOP Picks</div><div class="news-card featured">
+        <div class="card-header">
+          <span class="rank-badge">#1</span>
+          <span class="emoji-icon">💊</span>
+          <span class="utility-high">高實用性</span>
+        </div>
+        <h3>Adjunctive Denosumab Following Surgery in Pediatric Chronic Non-Bacterial Osteomyelitis of the Jaw: Does it Improve Outcomes?</h3>
+        <p class="journal-source">Journal of maxillofacial and oral surgery &middot; Adjunctive Denosumab Following Surgery in Pediatric Chronic Non-Bacterial Osteomyelitis of the Jaw: Does it Improve Outcomes? (An original research)</p>
+        <p>外科手術後輔以抗骨吸收劑丹使用於小兒顎骨慢性非細菌性骨髓炎，顯示在手術基礎上額外使用丹單克抗體可能改善臨床預後，提供一種新的生物學治療選項。</p>
+        <div class="pico-grid">
+            <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">患有顎骨慢性非細菌性骨髓炎（CNO）的兒童患者</span></div>
+            <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">手術後輔以丹單克抗體（Denosumab）</span></div>
+            <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">僅手術對照組</span></div>
+            <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">術後臨床結果比較，包含疼痛、腫脹與復發率</span></div>
+          </div>
+        <div class="card-footer">
+          <span class="tag">再生醫學</span><span class="tag">藥物治療</span><span class="tag">外科手術輔助</span>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43143872/" target="_blank" rel="noopener">閱讀原文 →</a>
+        </div>
+      </div><div class="news-card featured">
+        <div class="card-header">
+          <span class="rank-badge">#2</span>
+          <span class="emoji-icon">💉</span>
+          <span class="utility-mid">中實用性</span>
+        </div>
+        <h3>I-PRF injections as a stand-alone treatment in chronic disc displacement without reduction.</h3>
+        <p class="journal-source">Cranio : the journal of craniomandibular practice &middot; I-PRF injections as a stand-alone treatment in chronic disc displacement without reduction.</p>
+        <p>慢性無紅綜合症患者接受單獨注射富血小板纖維凝膠（I-PRF）與根治性關節穿刺加I-PRF之臨床結果無顯著差異，兩者皆顯著緩解疼痛與改善口開度，提供低侵入性治療選項。</p>
+        <div class="pico-grid">
+            <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">慢性無紅綜合症（DDwoR）患者</span></div>
+            <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">單獨注射富血小板纖維凝膠（I-PRF）</span></div>
+            <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">根治性關節穿刺加I-PRF</span></div>
+            <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">疼痛（pVAS）與無輔助口開度（MMO）改善情況</span></div>
+          </div>
+        <div class="card-footer">
+          <span class="tag">注射治療</span><span class="tag">保守治療</span><span class="tag">微創</span>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43143326/" target="_blank" rel="noopener">閱讀原文 →</a>
+        </div>
+      </div><div class="news-card featured">
+        <div class="card-header">
+          <span class="rank-badge">#3</span>
+          <span class="emoji-icon">⚖️</span>
+          <span class="utility-mid">中實用性</span>
+        </div>
+        <h3>Comparison of injectable platelet-rich fibrin and corticosteroid injections in the treatment of internal temporomandibular joint disorders.</h3>
+        <p class="journal-source">International journal of oral and maxillofacial surgery &middot; Comparison of injectable platelet-rich fibrin and corticosteroid injections in the treatment of internal temporomandibular joint disorders.</p>
+        <p>單次關節內注射富血小板纖維凝膠（i-PRF）與皮質類固醇（CS）在顎關節套疊紅變性患者身上的短期臨床效果無顯著差異，兩者皆可顯著改善疼痛、口開度與偏移量，但無優越性。</p>
+        <div class="pico-grid">
+            <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">顎關節套疊紅變性患者</span></div>
+            <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">單次關節內注射富血小板纖維凝膠（i-PRF）</span></div>
+            <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">關節內注射皮質類固醇</span></div>
+            <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">視覺類比量表（VAS）、口開度、偏移量與點擊音變化</span></div>
+          </div>
+        <div class="card-footer">
+          <span class="tag">注射治療</span><span class="tag">藥物治療</span><span class="tag">比較研究</span>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43139736/" target="_blank" rel="noopener">閱讀原文 →</a>
+        </div>
+      </div><div class="news-card featured">
+        <div class="card-header">
+          <span class="rank-badge">#4</span>
+          <span class="emoji-icon">👂</span>
+          <span class="utility-high">高實用性</span>
+        </div>
+        <h3>Persistent Aural-Muscular Dysfunction Syndrome (PAMDS).</h3>
+        <p class="journal-source">The Laryngoscope &middot; Persistent Aural-Muscular Dysfunction Syndrome (PAMDS)</p>
+        <p>定義持續性聽覺-肌功能症候群（PAMDS）為主要表現為聽覺充盈之功能性顎關節紊亂，提出診斷標準，強調與心理 distress 與肌肉緊張有關，提供新分類與治療路徑。</p>
+        <div class="pico-grid">
+            <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">慢性不明原因聽覺充盈患者</span></div>
+            <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">認知行為治療、物理治療、藥物治療</span></div>
+            <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">傳統顎關節障礙治療</span></div>
+            <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">症狀改善、功能回復與生活品質</span></div>
+          </div>
+        <div class="card-footer">
+          <span class="tag">心理因素</span><span class="tag">功能性疾病</span><span class="tag">診斷標準</span>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43133962/" target="_blank" rel="noopener">閱讀原文 →</a>
+        </div>
+      </div><div class="news-card featured">
+        <div class="card-header">
+          <span class="rank-badge">#5</span>
+          <span class="emoji-icon">📊</span>
+          <span class="utility-low">低實用性</span>
+        </div>
+        <h3>Therapeutic Ultrasound for Pain Management in Temporomandibular Disorders: A Systematic Review of Clinical Evidence From Controlled and Prospective Studies.</h3>
+        <p class="journal-source">Ultrasound in medicine &amp; biology &middot; Therapeutic Ultrasound for Pain Management in Temporomandibular Disorders: A Systematic Review of Clinical Evidence From Controlled and Prospective Studies.</p>
+        <p>治療性超音波在顎關節疾病疼痛管理之系統性評估顯示大多研究報告基線內疼痛顯著降低，但證實證據確定性極低，對口腔機能與生活品質影響不明確。</p>
+        <div class="pico-grid">
+            <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">顎關節疾病（TMD）患者</span></div>
+            <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">治療性超音波</span></div>
+            <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">常規治療或安慰劑</span></div>
+            <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">疼痛強度、口腔機能、生活品質改善情況</span></div>
+          </div>
+        <div class="card-footer">
+          <span class="tag">物理治療</span><span class="tag">審視文獻</span><span class="tag">疼痛管理</span>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/42946581/" target="_blank" rel="noopener">閱讀原文 →</a>
+        </div>
+      </div><div class="news-card featured">
+        <div class="card-header">
+          <span class="rank-badge">#6</span>
+          <span class="emoji-icon">👶</span>
+          <span class="utility-mid">中實用性</span>
+        </div>
+        <h3>Self-Reported Bruxism and Associated Symptoms Among Palestinian Adolescents: A Cross-Sectional Study.</h3>
+        <p class="journal-source">Journal of oral rehabilitation &middot; Self-Reported Bruxism and Associated Symptoms Among Palestinian Adolescents: A Cross-Sectional Study</p>
+        <p>巴勒斯坦青少年自述性磨牙（含睡眠與清醒）患率分別為9.7%與15.0%，兩者顯著關聯，並與顎關節症狀、睡眠困擾及心理 distress 密切相關。</p>
+        <div class="pico-grid">
+            <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">12-18歲巴勒斯坦青少年</span></div>
+            <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">問卷調查評估磨牙與相關症狀</span></div>
+            <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">無對照組</span></div>
+            <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">磨牙患率、相關症狀關聯與心理因素</span></div>
+          </div>
+        <div class="card-footer">
+          <span class="tag">磨牙與睡眠</span><span class="tag">流行病學</span><span class="tag">青少年</span>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43140199/" target="_blank" rel="noopener">閱讀原文 →</a>
+        </div>
+      </div><div class="news-card featured">
+        <div class="card-header">
+          <span class="rank-badge">#7</span>
+          <span class="emoji-icon">🔍</span>
+          <span class="utility-high">高實用性</span>
+        </div>
+        <h3>Clinical, psychosocial, and somatosensory differences between bruxers with and without painful temporomandibular disorders.</h3>
+        <p class="journal-source">Journal of dentistry &middot; Clinical, psychosocial, and somatosensory differences between bruxers with and without painful temporomandibular disorders.</p>
+        <p>有疼痛之磨牙患者與無痛磨牙患者比較，發現痛磨牙者周圍超敏更嚴重、心理負擔更重與功能受限更顯著，Central Sensitization Inventory（CSI）與痛覺有顯著相關。</p>
+        <div class="pico-grid">
+            <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">有磨牙習慣者</span></div>
+            <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">臨床、心理與感官評估比較</span></div>
+            <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">無痛磨牙組 vs. 有痛磨牙組</span></div>
+            <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">壓痛閾值、心理尺度、痛覺相關變項</span></div>
+          </div>
+        <div class="card-footer">
+          <span class="tag">磨牙與睡眠</span><span class="tag">心理因素</span><span class="tag">感官測試</span>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/42556699/" target="_blank" rel="noopener">閱讀原文 →</a>
+        </div>
+      </div><div class="news-card featured">
+        <div class="card-header">
+          <span class="rank-badge">#8</span>
+          <span class="emoji-icon">🏃</span>
+          <span class="utility-high">高實用性</span>
+        </div>
+        <h3>Effects of Aerobic Exercise and Strength Training on Nociplastic Pain and Clinical Features in Temporomandibular Disorders With Myalgia: A Randomized-Controlled Trial.</h3>
+        <p class="journal-source">Journal of oral rehabilitation &middot; Effects of Aerobic Exercise and Strength Training on Nociplastic Pain and Clinical Features in Temporomandibular Disorders With Myalgia: A Randomized-Controlled Trial</p>
+        <p>6週之 aerobic exercise（AE）與 strength training（ST）結合物理治療（PT）比較，AE組在中樞敏化症狀、疼痛強度與恐怖症方面顯著優於PT單組，顯示運動介入是TMD伴肌痛治療有效組成部分。</p>
+        <div class="pico-grid">
+            <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">伴肌痛顎關節疾病患者</span></div>
+            <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">物理治療加 aerobic exercise 或 strength training</span></div>
+            <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">物理治療單組</span></div>
+            <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">中樞敏化症狀、疼痛強度、 kinesiophobia、睡眠品質變化</span></div>
+          </div>
+        <div class="card-footer">
+          <span class="tag">運動治療</span><span class="tag">中樞敏化</span><span class="tag">隨機對照試驗</span>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/42517680/" target="_blank" rel="noopener">閱讀原文 →</a>
+        </div>
+      </div></div>
+
+  <div class="section"><div class="section-title"><span class="section-icon">📚</span>其他值得關注的文獻</div><div class="news-card">
+        <div class="card-header-row">
+          <span class="emoji-sm">🚨</span>
+          <span class="utility-high utility-sm">高</span>
+        </div>
+        <h3>Jaw claudication as an early manifestation of AL amyloidosis and differential diagnosis with temporomandibular disorders: Case series and systematic review.</h3>
+        <p class="journal-source">Cranio : the journal of craniomandibular practice</p>
+        <p>下顎痠軟可能為AL淀粉樣變性早期臨床表現，常誤診為顎關節疾病或巨細胞動脈炎，臨床需警惕伴有全身症狀時之淀粉樣變性可能。</p>
+        <div class="card-footer">
+          <span class="tag">系統性回顧</span><span class="tag">罕見疾病</span><span class="tag">鑑別診斷</span>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43136483/" target="_blank" rel="noopener">PubMed →</a>
+        </div>
+      </div><div class="news-card">
+        <div class="card-header-row">
+          <span class="emoji-sm">🦠</span>
+          <span class="utility-mid utility-sm">中</span>
+        </div>
+        <h3>Oral and Systemic Manifestations of Lyme Disease: A narrative literature review.</h3>
+        <p class="journal-source">Journal of dental hygiene : JDH</p>
+        <p>李姆病口腔表現包括顎關節痛、面神經麻痹、神經痛與口頸部紅色遷移性皮疹，牙醫專業人員需具辨識能體，以利早期發現與就醫。</p>
+        <div class="card-footer">
+          <span class="tag">流行病學</span><span class="tag">系統性疾病</span><span class="tag">牙科醫療</span>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43113339/" target="_blank" rel="noopener">PubMed →</a>
+        </div>
+      </div><div class="news-card">
+        <div class="card-header-row">
+          <span class="emoji-sm">🛠️</span>
+          <span class="utility-mid utility-sm">中</span>
+        </div>
+        <h3>Effects of a Self-Management Program for Temporomandibular Myalgia in Patients With Fibromyalgia: A Single-Arm Study.</h3>
+        <p class="journal-source">Pain management nursing : official journal of the American Society of Pain Management Nurses</p>
+        <p>線上疼痛神經科學教育輔以自理訓練對伴纖維肌痛顎肌痛患者之短期與長期影響，在運動誘發顎痛與痛覺認知上有持久改善，但心理症狀僅短期見效。</p>
+        <div class="card-footer">
+          <span class="tag">心理因素</span><span class="tag">自我管理</span><span class="tag">纖維肌痛</span>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/42315400/" target="_blank" rel="noopener">PubMed →</a>
+        </div>
+      </div><div class="news-card">
+        <div class="card-header-row">
+          <span class="emoji-sm">👂</span>
+          <span class="utility-high utility-sm">高</span>
+        </div>
+        <h3>Persistent Aural-Muscular Dysfunction Syndrome (PAMDS).</h3>
+        <p class="journal-source">The Laryngoscope</p>
+        <p>（重複條目，實則為同一PMID 43133962）定義持續性聽覺-肌功能症候群（PAMDS）為主要表現為聽覺充盈之功能性顎關節紊亂，提出診斷標準，強調與心理 distress 與肌肉緊張有關，提供新分類與治療路徑。</p>
+        <div class="card-footer">
+          <span class="tag">心理因素</span><span class="tag">功能性疾病</span><span class="tag">診斷標準</span>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43133962/" target="_blank" rel="noopener">PubMed →</a>
+        </div>
+      </div><div class="news-card">
+        <div class="card-header-row">
+          <span class="emoji-sm">🔬</span>
+          <span class="utility-mid utility-sm">中</span>
+        </div>
+        <h3>Regulated cell death in the temporomandibular joint: From disc internal derangement to osteoarthritis and tissue repair.</h3>
+        <p class="journal-source">Archives of oral biology</p>
+        <p>顎關節從紅綜合症到骨關節炎之調控細胞死亡機制綯訊，包含凋亡、壞死型細胞死亡與鈣化相關程式，提供細胞死亡通路之新治療靶點。</p>
+        <div class="card-footer">
+          <span class="tag">再生醫學</span><span class="tag">細胞死亡</span><span class="tag">病理機制</span>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/42914586/" target="_blank" rel="noopener">PubMed →</a>
+        </div>
+      </div><div class="news-card">
+        <div class="card-header-row">
+          <span class="emoji-sm">🌐</span>
+          <span class="utility-mid utility-sm">中</span>
+        </div>
+        <h3>Orofacial Pain and Dysfunction: From a TMD-centered discipline to a network of interconnected conditions.</h3>
+        <p class="journal-source">The Japanese dental science review</p>
+        <p>顎面疼痛與功能障礙領域從以顎關節疾病為中心轉向生物心社會網絡視角，強調與頭痛、磨牙、睡眠障礙及全身健康之互動，呼籲跨專業合作。</p>
+        <div class="card-footer">
+          <span class="tag">生物心理社會模型</span><span class="tag">跨領域合作</span><span class="tag">系統性方法</span>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/42733404/" target="_blank" rel="noopener">PubMed →</a>
+        </div>
+      </div><div class="news-card">
+        <div class="card-header-row">
+          <span class="emoji-sm">📋</span>
+          <span class="utility-mid utility-sm">中</span>
+        </div>
+        <h3>Clinical characteristics of unilateral and bilateral masticatory myofascial pain: an exploratory cross-sectional study.</h3>
+        <p class="journal-source">Quintessence international</p>
+        <p>單側與雙側咀嚼性肌肉痛臨床特徵比較，單側痛較早發病、年齡較大、側向負載痛感更明顯，提供分類與臨床決策依據。</p>
+        <div class="card-footer">
+          <span class="tag">疼痛機制</span><span class="tag">臨床特徵</span><span class="tag">肌肉痛</span>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/42752457/" target="_blank" rel="noopener">PubMed →</a>
+        </div>
+      </div><div class="news-card">
+        <div class="card-header-row">
+          <span class="emoji-sm">🏥</span>
+          <span class="utility-high utility-sm">高</span>
+        </div>
+        <h3>Systemic factors in temporomandibular disorders: current status, latest research, and implications in clinical dentistry.</h3>
+        <p class="journal-source">Quintessence international</p>
+        <p>系統性因子（如類風濕關節炎、自身免疫病、內分泌疾病、睡眠呼吸暫停、中樞敏化、藥物誘發性肌痛）對顎關節疾病因病維持與藥物耐受性有顯著影響，建議臨床上應進行系統性篩檢。</p>
+        <div class="card-footer">
+          <span class="tag">系統性因子</span><span class="tag">臨床影響</span><span class="tag">全身疾病</span>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/42522948/" target="_blank" rel="noopener">PubMed →</a>
+        </div>
+      </div><div class="news-card">
+        <div class="card-header-row">
+          <span class="emoji-sm">❌</span>
+          <span class="utility-low utility-sm">低</span>
+        </div>
+        <h3>Lack of Efficacy of Low-Dose Cyclobenzaprine on Electromyographic Activity Related to Sleep Bruxism: A Randomized Crossover Double-Blind Placebo-Controlled Clinical Trial.</h3>
+        <p class="journal-source">Journal of sleep research</p>
+        <p>低劑量環磷啶對睡眠磨牙肌電活動無顯著抑制作用，顯示其臨床實用性有限，未來可能需更高劑量或其他藥物。</p>
+        <div class="card-footer">
+          <span class="tag">藥物治療</span><span class="tag">磨牙</span><span class="tag">雙盲對照試驗</span>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/42666102/" target="_blank" rel="noopener">PubMed →</a>
+        </div>
+      </div><div class="news-card">
+        <div class="card-header-row">
+          <span class="emoji-sm">🦷</span>
+          <span class="utility-mid utility-sm">中</span>
+        </div>
+        <h3>Changes in Masticatory Performance of Patients With Myofascial Pain Before and After Splint Therapy: A Prospective Cohort Study.</h3>
+        <p class="journal-source">Clinical and experimental dental research</p>
+        <p>顎肌痛患者經3個月口內套矯正後，咬合參數（口開時間、偏斜度）顯著改善，但磨牙功能測定指標無顯著變化，顯示矯治對咬合有正向效果。</p>
+        <div class="card-footer">
+          <span class="tag">牙科物理治療</span><span class="tag">口內套矯正</span><span class="tag">磨牙功能</span>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43114928/" target="_blank" rel="noopener">PubMed →</a>
+        </div>
+      </div><div class="news-card">
+        <div class="card-header-row">
+          <span class="emoji-sm">🎓</span>
+          <span class="utility-mid utility-sm">中</span>
+        </div>
+        <h3>Undergraduate education in temporomandibular disorders at Nordic universities: a survey and Delphi study.</h3>
+        <p class="journal-source">Acta odontologica Scandinavica</p>
+        <p>北歐大學顎關節疾病本科教育內容與學分分配差異巨大，專家共識建議最低5學分、早期介入與DC/TMD軸一、二納入，但實務操作仍有巨大彈性。</p>
+        <div class="card-footer">
+          <span class="tag">教育</span><span class="tag">DC/TMD</span><span class="tag">學術共識</span>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43122695/" target="_blank" rel="noopener">PubMed →</a>
+        </div>
+      </div><div class="news-card">
+        <div class="card-header-row">
+          <span class="emoji-sm">💻</span>
+          <span class="utility-high utility-sm">高</span>
+        </div>
+        <h3>Virtual Patient-Based Learning for Predoctoral Neuropathic and Idiopathic Orofacial Pain Education: Content Validity and Preliminary Educational Outcomes.</h3>
+        <p class="journal-source">European journal of dental education</p>
+        <p>虛擬病患學習平台（NOP-VPBL）對預科牙醫生態痛識別與診斷表現提升有顯著幫助，內容效度優良，是輔助痛症教育之有效工具。</p>
+        <div class="card-footer">
+          <span class="tag">數位學習</span><span class="tag">教育工具</span><span class="tag">神經病性疼痛</span>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43133875/" target="_blank" rel="noopener">PubMed →</a>
+        </div>
+      </div><div class="news-card">
+        <div class="card-header-row">
+          <span class="emoji-sm">🤖</span>
+          <span class="utility-low utility-sm">低</span>
+        </div>
+        <h3>Quality, understandability, and readability of artificial intelligence chatbot responses to patient questions on temporomandibular joint arthrocentesis: A comparative study of five platforms.</h3>
+        <p class="journal-source">Cranio : the journal of craniomandibular practice</p>
+        <p>五大主流AI對話平台回答顎關節穿刺問題之品質與易讀性分析，雖然整體品質不錯，但可操作性極低、語言層次高，需醫療專業人員驗證與平語言調適。</p>
+        <div class="card-footer">
+          <span class="tag">人工智慧</span><span class="tag">病患教育</span><span class="tag">可讀性</span>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43138190/" target="_blank" rel="noopener">PubMed →</a>
+        </div>
+      </div><div class="news-card">
+        <div class="card-header-row">
+          <span class="emoji-sm">🧠</span>
+          <span class="utility-mid utility-sm">中</span>
+        </div>
+        <h3>Anxiety and Early Maladaptive Schemas in Patients with Temporomandibular Disorders: A Case-Control Study.</h3>
+        <p class="journal-source">Journal of dentistry</p>
+        <p>顎關節疾病患者焦慮與早期適應不良圖式比分佈健康對照組顯著提高，特別是不信任/虐待與絲絡/未發展自我的圖式，心理因素在TMD中扮演重要角色。</p>
+        <div class="card-footer">
+          <span class="tag">心理因素</span><span class="tag">適應不良圖式</span><span class="tag">焦慮</span>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43128755/" target="_blank" rel="noopener">PubMed →</a>
+        </div>
+      </div><div class="news-card">
+        <div class="card-header-row">
+          <span class="emoji-sm">🧪</span>
+          <span class="utility-low utility-sm">低</span>
+        </div>
+        <h3>Effects of Combined Thermal-Mechanical Stimulation on Pain Sensitivity and Temporal Summation in Oral Mucosa and Facial Skin of Young Adult Participants.</h3>
+        <p class="journal-source">European journal of pain</p>
+        <p>複合熱機械刺激對口腔黏膜與臉部皮膚之痛覺敏感與時間 summation 有明顯影響，面部皮膚對熱刺激更敏感，提供痛覺生理基礎研究資訊。</p>
+        <div class="card-footer">
+          <span class="tag">疼痛機制</span><span class="tag">感官測試</span><span class="tag">實驗研究</span>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43108644/" target="_blank" rel="noopener">PubMed →</a>
+        </div>
+      </div><div class="news-card">
+        <div class="card-header-row">
+          <span class="emoji-sm">🖥️</span>
+          <span class="utility-high utility-sm">高</span>
+        </div>
+        <h3>Multimodal diagnostic imaging protocol for a rare life-threatening vessel traversing an old ankylotic mass: a case report.</h3>
+        <p class="journal-source">BMC oral health</p>
+        <p>顎關節骨融合病例中發現橫越骨塊的異常中膜動脈，多模態影像（CTA/MRA）對手術規劃至關重要，可避免血管損傷。</p>
+        <div class="card-footer">
+          <span class="tag">影像診斷</span><span class="tag">外科手術</span><span class="tag">血管異常</span>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43127519/" target="_blank" rel="noopener">PubMed →</a>
+        </div>
+      </div><div class="news-card">
+        <div class="card-header-row">
+          <span class="emoji-sm">🔄</span>
+          <span class="utility-mid utility-sm">中</span>
+        </div>
+        <h3>Rotation-translation coupling of the mandible following total temporomandibular joint replacement surgery: an in vivo kinematics study.</h3>
+        <p class="journal-source">Journal of biomechanics</p>
+        <p>全顎關節置換手術後顎部運動學特徵，示手術導致轉動 dominant 運動模式與固定軌跡改變，影響機能預後。</p>
+        <div class="card-footer">
+          <span class="tag">手術治療</span><span class="tag">運動學</span><span class="tag">義肢功能</span>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43072347/" target="_blank" rel="noopener">PubMed →</a>
+        </div>
+      </div><div class="news-card">
+        <div class="card-header-row">
+          <span class="emoji-sm">🩺</span>
+          <span class="utility-mid utility-sm">中</span>
+        </div>
+        <h3>Orofacial Pain: Where Dentistry Meets Medicine.</h3>
+        <p class="journal-source">Dental clinics of North America</p>
+        <p>顎面疼痛領域跨醫療界整合概述，強調牙醫與醫師合作在疼痛病理、藥物管理與多學科照護中的角色。</p>
+        <div class="card-footer">
+          <span class="tag">跨界合作</span><span class="tag">綜合治療</span><span class="tag">疼痛管理</span>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43039490/" target="_blank" rel="noopener">PubMed →</a>
+        </div>
+      </div></div>
+
+  <div class="topic-section section"><div class="section-title"><span class="section-icon">📊</span>主題分佈</div><div class="topic-row">
+        <span class="topic-name">疼痛機制與神經科學</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:100%"></div></div>
+        <span class="topic-count">14</span>
+      </div><div class="topic-row">
+        <span class="topic-name">心理因素</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:79%"></div></div>
+        <span class="topic-count">11</span>
+      </div><div class="topic-row">
+        <span class="topic-name">行為與心理治療</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:64%"></div></div>
+        <span class="topic-count">9</span>
+      </div><div class="topic-row">
+        <span class="topic-name">磨牙與睡眠</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:57%"></div></div>
+        <span class="topic-count">8</span>
+      </div><div class="topic-row">
+        <span class="topic-name">頭痛與偏頭痛</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:36%"></div></div>
+        <span class="topic-count">5</span>
+      </div><div class="topic-row">
+        <span class="topic-name">結構性TMJ疾病</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:50%"></div></div>
+        <span class="topic-count">7</span>
+      </div><div class="topic-row">
+        <span class="topic-name">牙科與物理治療</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:50%"></div></div>
+        <span class="topic-count">7</span>
+      </div><div class="topic-row">
+        <span class="topic-name">藥物與注射治療</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:50%"></div></div>
+        <span class="topic-count">7</span>
+      </div><div class="topic-row">
+        <span class="topic-name">手術治療</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:29%"></div></div>
+        <span class="topic-count">4</span>
+      </div><div class="topic-row">
+        <span class="topic-name">影像診斷</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:29%"></div></div>
+        <span class="topic-count">4</span>
+      </div><div class="topic-row">
+        <span class="topic-name">流行病學</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:29%"></div></div>
+        <span class="topic-count">4</span>
+      </div><div class="topic-row">
+        <span class="topic-name">診斷標準DC/TMD</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:29%"></div></div>
+        <span class="topic-count">4</span>
+      </div><div class="topic-row">
+        <span class="topic-name">系統性回顧</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:21%"></div></div>
+        <span class="topic-count">3</span>
+      </div><div class="topic-row">
+        <span class="topic-name">隨機對照試驗</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:21%"></div></div>
+        <span class="topic-count">3</span>
+      </div><div class="topic-row">
+        <span class="topic-name">生活品質</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:21%"></div></div>
+        <span class="topic-count">3</span>
+      </div></div>
+
+  <div class="keywords-section section"><div class="section-title"><span class="section-icon">🏷️</span>關鍵字</div><div class="keywords"><span class="keyword">顎關節紊亂</span><span class="keyword">慢性疼痛</span><span class="keyword">中樞敏化</span><span class="keyword">再生醫學</span><span class="keyword">運動治療</span><span class="keyword">影像診斷</span><span class="keyword">心理因素</span><span class="keyword">系統性疾病</span><span class="keyword">DC/TMD</span><span class="keyword">藥物治療</span></div></div>
+
+  <div class="clinic-banner">
+    <div class="clinic-links">
+      <a href="https://www.leepsyclinic.com/" class="clinic-link" target="_blank" rel="noopener">
+        <span class="clinic-icon">🏥</span>
+        <span class="clinic-name">李政洋身心診所首頁</span>
+        <span class="clinic-arrow">→</span>
+      </a>
+      <a href="https://blog.leepsyclinic.com/" class="clinic-link" target="_blank" rel="noopener">
+        <span class="clinic-icon">📬</span>
+        <span class="clinic-name">訂閱電子報<span class="clinic-desc"> &middot; 最新身心醫學資訊</span></span>
+        <span class="clinic-arrow">→</span>
+      </a>
+      <a href="https://buymeacoffee.com/CYlee" class="clinic-link" target="_blank" rel="noopener">
+        <span class="clinic-icon">☕</span>
+        <span class="clinic-name">Buy Me a Coffee<span class="clinic-desc"> &middot; 支持本研究計畫</span></span>
+        <span class="clinic-arrow">→</span>
+      </a>
+    </div>
+  </div>
+
+  <footer>
+    <span>資料來源：PubMed &middot; 分析模型：nvidia/nemotron-3.5-lightning-30b-a3b</span>
+    <span><a href="https://github.com/u8901006/TMJ-disorder">GitHub</a></span>
+  </footer>
+</div>
+</body>
+</html>
